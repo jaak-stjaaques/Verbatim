@@ -3,7 +3,7 @@
 """Draw VERBATIM's boot logo and pack it into a small RGB565 run-length bitmap: assets/verbatim-boot.png
 (240 x 240), assets/logo.png (480 x 480) and firmware/gen/verbatim_boot_logo.h (what the firmware draws).
 
-The logo: two big quotation marks, word for word, printed through the chip's lattice (each one cut into thin bars),
+The logo: two big quotation marks printed through the chip's lattice (each one cut into thin bars),
 and between them the word VERBATIM as the chip says it: its frames, a bar each, as loud as each frame is (amber:
 buzz, blue: hiss), read from the word's own data in firmware/gen/verbatim_words.h."""
 
@@ -89,9 +89,9 @@ def mark(m, cx, cy, r, turn):
 mask = Image.new("L", img.size, 0)
 R = 11
 for cx in (30, 62):                     # the opening mark, two 6s (their discs at the bottom)
-    mark(mask, cx, 94, R, True)
+    mark(mask, cx, 103, R, True)
 for cx in (178, 210):                   # the closing mark, two 9s (their discs at the top)
-    mark(mask, cx, 66, R, False)
+    mark(mask, cx, 75, R, False)
 bars = Image.new("L", img.size, 0)
 bd = ImageDraw.Draw(bars)
 for x in range(0, 240 * S, 4 * S):
@@ -102,7 +102,7 @@ fr = word_frames("VERBATIM")
 n = len(fr)
 bw = 3
 x = 120 - n * bw / 2
-base = 82
+base = 91
 for e, voiced in fr:
     h = 2 + e * 2.6
     c = AMBER if voiced else BLUE
@@ -120,11 +120,8 @@ widths = [d.textlength(ch, font=font) for ch in text]
 total = sum(widths) + gap * (len(text) - 1)
 x = (240 * S - total) / 2
 for i, (ch, w) in enumerate(zip(text, widths)):
-    d.text((x, 140 * S), ch, font=font, fill=INK)
+    d.text((x, 149 * S), ch, font=font, fill=INK)
     x += w + gap
-small = ImageFont.truetype(str(root / "assets/fonts/IBMPlexMono-Medium.ttf"), 9 * S)
-sub = "WORD FOR WORD, UNTIL IT ISN'T"
-d.text(((240 * S - d.textlength(sub, font=small)) / 2, 174 * S), sub, font=small, fill=mix(GREEN, 0.9))
 
 image = img.resize((240, 240), Image.LANCZOS)
 image = image.quantize(colors=96, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGB")
