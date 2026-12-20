@@ -2,7 +2,7 @@
 
 ## The idea in one minute
 
-<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: two big quotation marks cut into thin green bars, between them the word VERBATIM as the chip says it, a bar for each frame; VERBATIM, WORD FOR WORD, UNTIL IT ISN'T"></p>
+<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: two big quotation marks cut into thin green bars, between them the word VERBATIM as the chip says it, a bar for each frame; VERBATIM"></p>
 
 In 1978 Texas Instruments put a talking chip in a toy, the Speak & Spell. The chip, the **TMS5100**, does not play
 recordings. It holds a little model of a **throat**: a buzz (the vocal cords) or a hiss (breath) goes through a filter

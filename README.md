@@ -1,7 +1,7 @@
 # VERBATIM
 
 <p align="center">
-  <img src="docs/screenshots/boot.png" width="320" alt="VERBATIM boot screen: two big quotation marks cut into thin green bars, between them the word VERBATIM as the chip says it, a bar for each frame; WORD FOR WORD, UNTIL IT ISN'T">
+  <img src="docs/screenshots/boot.png" width="320" alt="VERBATIM boot screen: two big quotation marks cut into thin green bars, between them the word VERBATIM as the chip says it, a bar for each frame">
   <img src="docs/screenshots/home.png" width="320" alt="HOME page: the 27 words on the keys in three columns of nine, MY ANCIENT FATHER CRIES THEIR CLEVER CROW TOO IF, the word being said lit amber on green">
 </p>
 <p align="center">
